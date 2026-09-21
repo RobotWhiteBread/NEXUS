@@ -1,0 +1,87 @@
+{
+  "generated": "2026-09-21T12:43:21+00:00",
+  "known_limits": [
+    "Incident Location is the publisher's own field and is NOT reliably an event location. Release_06 alone contains 44 records whose stated location is an institutional address - 'Las Vegas, Nevada' is Bigelow Aerospace, where the AAWSAP research was contracted, and 'Washington, D.C.' is where that contract was administered. Neither is where anything was observed.",
+    "Location granularity is coarse: roughly 96% are country or region level ('USSR', 'Germany'). This data does not support spatial clustering.",
+    "Incident Date formats are mixed and preserved verbatim rather than normalised: M/D/YY, 'November, 1955', '1952-1953' and bare years all appear.",
+    "Release_01 and Release_02 rows largely originate from community mirrors on Hugging Face and carry no VIRIN, because those mirrors did not copy that column. The per-row `source` field records this.",
+    "Related-media edges are only as complete as the detail panes that were read. An absent edge means it was not observed, not that the publisher asserts no relationship."
+  ],
+  "licence": "Underlying records are US federal government works, public domain under 17 U.S.C. 105.",
+  "n_catalog_rows": 525,
+  "n_related_media_edges": 2214,
+  "per_release": {
+    "Release_1": {
+      "by_type": {
+        "(unstated)": 233,
+        ".pdf": 4
+      },
+      "rows": 237,
+      "with_description": 233,
+      "with_incident_date": 154,
+      "with_incident_location": 151,
+      "with_virin": 0
+    },
+    "Release_2": {
+      "by_type": {
+        "(unstated)": 63,
+        ".pdf": 1
+      },
+      "rows": 64,
+      "with_description": 63,
+      "with_incident_date": 55,
+      "with_incident_location": 58,
+      "with_virin": 0
+    },
+    "Release_3": {
+      "by_type": {
+        ".aud": 3,
+        ".img": 10,
+        ".pdf": 53,
+        ".vid": 6
+      },
+      "rows": 72,
+      "with_description": 59,
+      "with_incident_date": 65,
+      "with_incident_location": 55,
+      "with_virin": 59
+    },
+    "Release_4": {
+      "by_type": {
+        ".aud": 4,
+        ".img": 3,
+        ".pdf": 13,
+        ".vid": 19
+      },
+      "rows": 39,
+      "with_description": 16,
+      "with_incident_date": 39,
+      "with_incident_location": 38,
+      "with_virin": 16
+    },
+    "Release_5": {
+      "by_type": {
+        ".img": 3,
+        ".pdf": 22,
+        ".vid": 16
+      },
+      "rows": 41,
+      "with_description": 24,
+      "with_incident_date": 41,
+      "with_incident_location": 31,
+      "with_virin": 24
+    },
+    "Release_6": {
+      "by_type": {
+        ".aud": 1,
+        ".pdf": 56,
+        ".vid": 15
+      },
+      "rows": 72,
+      "with_description": 56,
+      "with_incident_date": 71,
+      "with_incident_location": 70,
+      "with_virin": 56
+    }
+  }
+}
